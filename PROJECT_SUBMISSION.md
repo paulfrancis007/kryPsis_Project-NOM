@@ -2,16 +2,16 @@
 
 ## 1. Team details
 
-- **Team name:**
-- **Team leader:**
-- **Team members:**
-- **College / institution:**
-- **Contact email or phone (team leader):**
+- **Team name:** kryPsis
+- **Team leader:** Paul Francis
+- **Team members:** Jonathan George
+- **College / institution:** Mar Athanasius College of Engineering
+- **Contact email or phone (team leader):** paulfrancis.8e@gamil.com
 
 ## 2. Project overview
 
-- **Project title:**
-- **Problem statement:**
+- **Project title:** Project-NOM
+- **Problem statement:** 
 - **Proposed solution:**
 - **Who benefits from this project?**
 
