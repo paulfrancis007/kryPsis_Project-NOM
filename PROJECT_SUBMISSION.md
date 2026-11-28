@@ -12,8 +12,11 @@
 
 - **Project title:** Project-NOM
 - **Problem statement:** 
+Humanity has spent centuries developing increasingly sophisticated food delivery systems, yet somehow, the final few centimetres between a snack and someone's mouth remain tragically dependent on human effort. We decided this was an unacceptable technological bottleneck.
 - **Proposed solution:**
+A rover-mounted automated food-launching mechanism designed to deliver small snacks through a controlled mechanical launch system. Because apparently, walking up to someone and handing them a biscuit was too conventional. The system combines a mobile rover platform with an automated catapult mechanism, bringing together robotics, mechanical engineering, and questionable snack-delivery logistics.
 - **Who benefits from this project?**
+Anyone who is hungry, lazy, curious, or simply willing to become a test subject for the future of unnecessarily complicated food delivery. Also, anyone who enjoys watching engineering take a completely unnecessary but entertaining direction.
 
 ## 3. Technical details
 
