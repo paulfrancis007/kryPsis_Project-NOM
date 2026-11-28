@@ -21,21 +21,12 @@ Anyone who is hungry, lazy, curious, or simply willing to become a test subject 
 ## 3. Technical details
 
 - **Hardware / components used:**
-Rover chassis and wheels
-DC motors for rover movement
-Automated rubber-band catapult mechanism
-Mechanical loading and release assembly
-Motor drivers
-Battery and power supply system
-Structural mounting components
-Small, lightweight food items for demonstrations
+Rover chassis and wheels, DC motors for rover movement, Automated rubber-band, catapult mechanism, Mechanical loading and release assembly, Motor drivers, Battery and power supply system, Structural mounting components, Small, lightweight food items for demonstrations
 - **Software / programming languages / frameworks used:**
 Arduino IDE
 Embedded C / C++
 - **Sensors, boards, or modules used:**
-Microcontroller board
-Servo motor
-Motor control modules
+Microcontroller board, Servo motor, Motor control modules
 - **Communication protocols / connectivity (if any):**
 Wired control connections between the controller, motor drivers, and actuators
 
