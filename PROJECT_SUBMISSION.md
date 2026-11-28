@@ -53,5 +53,5 @@ List tutorials, libraries, datasets, open-source projects, and other resources u
 
 Confirm that the submitted work is your team's work and that all third-party material is appropriately credited.
 
-- **Team leader name:**
-- **Date:**
+- **Team leader name:** Paul Francis
+- **Date:**28/11/2026
